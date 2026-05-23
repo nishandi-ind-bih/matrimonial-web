@@ -13,6 +13,7 @@ import { InboxPage } from '@/pages/matchmaking/InboxPage'
 import { ConnectionsPage } from '@/pages/matchmaking/ConnectionsPage'
 import { ChatPage } from '@/pages/chat/ChatPage'
 import { MyProfilePage } from '@/pages/profile/MyProfilePage'
+import { PublicProfilePage } from '@/pages/profile/PublicProfilePage'
 import { RequireAuth, RequireCompleteProfile } from './guards'
 
 export const router = createBrowserRouter([
@@ -55,6 +56,7 @@ export const router = createBrowserRouter([
           { path: 'connections', element: <ConnectionsPage /> },
           { path: 'chat', element: <ChatPage /> },
           { path: 'profile/me', element: <MyProfilePage /> },
+          { path: 'profile/:id', element: <PublicProfilePage /> },
         ],
       },
     ],
