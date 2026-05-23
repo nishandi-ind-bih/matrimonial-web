@@ -1,6 +1,8 @@
 node_modules/
 dist/
-.env
-*.local
+# .env.development and .env.production are committed (no secrets)
+# .env.local and .env.*.local are gitignored — put machine-specific overrides there
+.env.local
+.env.*.local
 dev-private.pem
 dev-public.pem
